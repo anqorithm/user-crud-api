@@ -8,7 +8,7 @@ dependencies = [
     "sqlalchemy[asyncio]",
     "redis[asyncio]",
     "asyncpg",
-    "python-jose[cryptography]",
+    "pyjwt",
     "passlib[bcrypt]",
     "python-multipart",
     "aiofiles",
